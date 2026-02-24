@@ -1,0 +1,568 @@
+<!-- wp:group {"align":"full","className":"revived-services-hero","style":{"spacing":{"padding":{"top":"0","bottom":"0"}}},"backgroundColor":"cloud","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull revived-services-hero has-cloud-background-color has-background" style="padding-top:0;padding-bottom:0">
+
+<!-- wp:columns {"style":{"spacing":{"padding":{"top":"clamp(48px, 6vw, 80px)","bottom":"clamp(48px, 6vw, 80px)"},"blockGap":{"left":"clamp(2rem, 4vw, 4rem)"}}}} -->
+<div class="wp-block-columns" style="padding-top:clamp(48px, 6vw, 80px);padding-bottom:clamp(48px, 6vw, 80px)">
+
+<!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%">
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.85rem","fontWeight":"600","letterSpacing":"2px","textTransform":"uppercase"}},"textColor":"secondary"} -->
+<p class="has-secondary-color has-text-color" style="font-size:0.85rem;font-weight:600;letter-spacing:2px;text-transform:uppercase">Our Services</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1,"style":{"typography":{"fontSize":"clamp(2rem, 4vw, 3rem)","fontWeight":"800"}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h1 class="wp-block-heading has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:clamp(2rem, 4vw, 3rem);font-weight:800">Premium Services for Every <em>Event</em></h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.333), 1.1rem)","lineHeight":"1.7"}},"textColor":"slate"} -->
+<p class="has-slate-color has-text-color" style="font-size:clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.333), 1.1rem);line-height:1.7">From custom IV therapy treatments to branded promotional products, RevIVed provides everything you need to elevate your event experience and keep your guests feeling their best.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"32px"}}}} -->
+<div class="wp-block-buttons" style="margin-top:32px">
+<!-- wp:button {"backgroundColor":"secondary","textColor":"white","style":{"border":{"radius":"50px"},"spacing":{"padding":{"top":"14px","bottom":"14px","left":"36px","right":"36px"}},"typography":{"fontSize":"clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.111), 0.95rem)","fontWeight":"600","letterSpacing":"1px","textTransform":"uppercase"}}} -->
+<div class="wp-block-button" style="font-size:clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.111), 0.95rem);font-weight:600;letter-spacing:1px;text-transform:uppercase"><a class="wp-block-button__link has-secondary-background-color has-white-color has-text-color has-background wp-element-button" href="/free-quote/" style="border-radius:50px;padding-top:14px;padding-right:36px;padding-bottom:14px;padding-left:36px">Get a Free Quote</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"is-style-outline","style":{"border":{"radius":"50px"},"spacing":{"padding":{"top":"14px","bottom":"14px","left":"36px","right":"36px"}},"typography":{"fontSize":"clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.111), 0.95rem)","fontWeight":"600","letterSpacing":"1px","textTransform":"uppercase"}},"textColor":"primary"} -->
+<div class="wp-block-button is-style-outline" style="font-size:clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.111), 0.95rem);font-weight:600;letter-spacing:1px;text-transform:uppercase"><a class="wp-block-button__link has-primary-color has-text-color wp-element-button" href="#iv-treatments" style="border-radius:50px;padding-top:14px;padding-right:36px;padding-bottom:14px;padding-left:36px">Explore Treatments</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center","width":"45%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:45%">
+
+<!-- wp:image {"sizeSlug":"large","className":"revived-hero-image","style":{"border":{"radius":"16px"}}} -->
+<figure class="wp-block-image size-large revived-hero-image" style="border-radius:16px"><img src="/wp-content/uploads/2026/02/services-hero-placeholder.svg" alt="RevIVed premium IV therapy services"/></figure>
+<!-- /wp:image -->
+
+</div>
+<!-- /wp:column -->
+
+</div>
+<!-- /wp:columns -->
+
+</div>
+<!-- /wp:group -->
+
+
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"clamp(48px, 6vw, 80px)","bottom":"clamp(48px, 6vw, 80px)","left":"clamp(1.5rem, 4vw, 4rem)","right":"clamp(1.5rem, 4vw, 4rem)"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="padding-top:clamp(48px, 6vw, 80px);padding-bottom:clamp(48px, 6vw, 80px);padding-left:clamp(1.5rem, 4vw, 4rem);padding-right:clamp(1.5rem, 4vw, 4rem)">
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600","letterSpacing":"2px","textTransform":"uppercase"}},"textColor":"secondary"} -->
+<p class="has-text-align-center has-secondary-color has-text-color" style="font-size:0.85rem;font-weight:600;letter-spacing:2px;text-transform:uppercase">IV Therapy Treatments</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"textAlign":"center","style":{"typography":{"fontSize":"clamp(1.5rem, 3vw, 2.25rem)","fontWeight":"700"},"spacing":{"margin":{"bottom":"16px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h2 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:clamp(1.5rem, 3vw, 2.25rem);font-weight:700;margin-bottom:16px" id="iv-treatments">Choose Your <em>Treatment</em></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.185), 1rem)","lineHeight":"1.75"},"layout":{"selfStretch":"fixed","flexSize":"680px"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.185), 1rem);line-height:1.75">Our licensed nurses set up a dedicated IV therapy lounge at your event. Attendees select the treatment that fits their needs — and our team handles the rest.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"24px"},"margin":{"top":"48px"}}}} -->
+<div class="wp-block-columns" style="margin-top:48px">
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card revived-service-card-v2","style":{"border":{"radius":"16px"},"spacing":{"padding":{"top":"32px","bottom":"32px","left":"24px","right":"24px"}}},"backgroundColor":"cloud","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card revived-service-card-v2 has-cloud-background-color has-background" style="border-radius:16px;padding-top:32px;padding-bottom:32px;padding-left:24px;padding-right:24px">
+
+<!-- wp:image {"align":"center","width":"100","sizeSlug":"full","className":"revived-service-icon"} -->
+<figure class="wp-block-image aligncenter size-full revived-service-icon" style="width:100px"><img src="/wp-content/uploads/2026/02/rehydrate-iv-bag.png" alt="ReHydrate IV Bag"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"1.15rem","fontWeight":"700"},"spacing":{"margin":{"top":"12px","bottom":"8px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h3 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:1.15rem;font-weight:700;margin-top:12px;margin-bottom:8px">ReHydrate</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.9rem","lineHeight":"1.6"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:0.9rem;line-height:1.6">Rapid rehydration with electrolyte-rich IV fluids for maximum recovery.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"secondary"} -->
+<p class="has-text-align-center has-secondary-color has-text-color" style="font-size:0.85rem;font-weight:600"><a href="/iv-therapy/rehydrate/">Learn More →</a></p>
+<!-- /wp:paragraph -->
+
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card revived-service-card-v2","style":{"border":{"radius":"16px"},"spacing":{"padding":{"top":"32px","bottom":"32px","left":"24px","right":"24px"}}},"backgroundColor":"cloud","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card revived-service-card-v2 has-cloud-background-color has-background" style="border-radius:16px;padding-top:32px;padding-bottom:32px;padding-left:24px;padding-right:24px">
+
+<!-- wp:image {"align":"center","width":"100","sizeSlug":"full","className":"revived-service-icon"} -->
+<figure class="wp-block-image aligncenter size-full revived-service-icon" style="width:100px"><img src="/wp-content/uploads/2026/02/reenergize-bag.png" alt="ReEnergize IV Bag"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"1.15rem","fontWeight":"700"},"spacing":{"margin":{"top":"12px","bottom":"8px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h3 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:1.15rem;font-weight:700;margin-top:12px;margin-bottom:8px">ReEnergize</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.9rem","lineHeight":"1.6"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:0.9rem;line-height:1.6">B-vitamin and amino acid infusions to power through long event days.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"secondary"} -->
+<p class="has-text-align-center has-secondary-color has-text-color" style="font-size:0.85rem;font-weight:600"><a href="/iv-therapy/reenergize/">Learn More →</a></p>
+<!-- /wp:paragraph -->
+
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card revived-service-card-v2","style":{"border":{"radius":"16px"},"spacing":{"padding":{"top":"32px","bottom":"32px","left":"24px","right":"24px"}}},"backgroundColor":"cloud","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card revived-service-card-v2 has-cloud-background-color has-background" style="border-radius:16px;padding-top:32px;padding-bottom:32px;padding-left:24px;padding-right:24px">
+
+<!-- wp:image {"align":"center","width":"100","sizeSlug":"full","className":"revived-service-icon"} -->
+<figure class="wp-block-image aligncenter size-full revived-service-icon" style="width:100px"><img src="/wp-content/uploads/2026/02/recover-bag.png" alt="Recover IV Bag"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"1.15rem","fontWeight":"700"},"spacing":{"margin":{"top":"12px","bottom":"8px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h3 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:1.15rem;font-weight:700;margin-top:12px;margin-bottom:8px">Recover</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.9rem","lineHeight":"1.6"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:0.9rem;line-height:1.6">Post-event recovery blend with anti-inflammatory and pain-relief compounds.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"secondary"} -->
+<p class="has-text-align-center has-secondary-color has-text-color" style="font-size:0.85rem;font-weight:600"><a href="/iv-therapy/recover/">Learn More →</a></p>
+<!-- /wp:paragraph -->
+
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+</div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"24px"},"margin":{"top":"24px"}}}} -->
+<div class="wp-block-columns" style="margin-top:24px">
+
+<!-- wp:column {"width":"16.66%"} -->
+<div class="wp-block-column" style="flex-basis:16.66%"></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card revived-service-card-v2","style":{"border":{"radius":"16px"},"spacing":{"padding":{"top":"32px","bottom":"32px","left":"24px","right":"24px"}}},"backgroundColor":"cloud","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card revived-service-card-v2 has-cloud-background-color has-background" style="border-radius:16px;padding-top:32px;padding-bottom:32px;padding-left:24px;padding-right:24px">
+
+<!-- wp:image {"align":"center","width":"100","sizeSlug":"full","className":"revived-service-icon"} -->
+<figure class="wp-block-image aligncenter size-full revived-service-icon" style="width:100px"><img src="/wp-content/uploads/2026/02/reboost-bag.png" alt="Immune Boost IV Bag"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"1.15rem","fontWeight":"700"},"spacing":{"margin":{"top":"12px","bottom":"8px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h3 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:1.15rem;font-weight:700;margin-top:12px;margin-bottom:8px">Immune Boost</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.9rem","lineHeight":"1.6"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:0.9rem;line-height:1.6">High-dose Vitamin C and zinc infusions to keep defenses strong.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"secondary"} -->
+<p class="has-text-align-center has-secondary-color has-text-color" style="font-size:0.85rem;font-weight:600"><a href="/iv-therapy/immune-boost/">Learn More →</a></p>
+<!-- /wp:paragraph -->
+
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card revived-service-card-v2","style":{"border":{"radius":"16px"},"spacing":{"padding":{"top":"32px","bottom":"32px","left":"24px","right":"24px"}}},"backgroundColor":"cloud","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card revived-service-card-v2 has-cloud-background-color has-background" style="border-radius:16px;padding-top:32px;padding-bottom:32px;padding-left:24px;padding-right:24px">
+
+<!-- wp:image {"align":"center","width":"100","sizeSlug":"full","className":"revived-service-icon"} -->
+<figure class="wp-block-image aligncenter size-full revived-service-icon" style="width:100px"><img src="/wp-content/uploads/2026/02/reset-bag.png" alt="Hangover Reset IV Bag"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"1.15rem","fontWeight":"700"},"spacing":{"margin":{"top":"12px","bottom":"8px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h3 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:1.15rem;font-weight:700;margin-top:12px;margin-bottom:8px">Hangover Reset</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.9rem","lineHeight":"1.6"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:0.9rem;line-height:1.6">Fast-acting relief with anti-nausea meds, fluids, and vital nutrients.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600"}},"textColor":"secondary"} -->
+<p class="has-text-align-center has-secondary-color has-text-color" style="font-size:0.85rem;font-weight:600"><a href="/iv-therapy/hangover-reset/">Learn More →</a></p>
+<!-- /wp:paragraph -->
+
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"16.66%"} -->
+<div class="wp-block-column" style="flex-basis:16.66%"></div>
+<!-- /wp:column -->
+
+</div>
+<!-- /wp:columns -->
+
+</div>
+<!-- /wp:group -->
+
+
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"clamp(48px, 6vw, 80px)","bottom":"clamp(48px, 6vw, 80px)","left":"clamp(1.5rem, 4vw, 4rem)","right":"clamp(1.5rem, 4vw, 4rem)"}}},"backgroundColor":"ice-blue","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-ice-blue-background-color has-background" style="padding-top:clamp(48px, 6vw, 80px);padding-bottom:clamp(48px, 6vw, 80px);padding-left:clamp(1.5rem, 4vw, 4rem);padding-right:clamp(1.5rem, 4vw, 4rem)">
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","fontWeight":"600","letterSpacing":"2px","textTransform":"uppercase"}},"textColor":"accent"} -->
+<p class="has-text-align-center has-accent-color has-text-color" style="font-size:0.85rem;font-weight:600;letter-spacing:2px;text-transform:uppercase">Enhance Your Treatment</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"textAlign":"center","style":{"typography":{"fontSize":"clamp(1.5rem, 3vw, 2.25rem)","fontWeight":"700"},"spacing":{"margin":{"bottom":"16px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h2 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:clamp(1.5rem, 3vw, 2.25rem);font-weight:700;margin-bottom:16px">Booster <em>Add-Ons</em></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.185), 1rem)"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.185), 1rem)">Supercharge any IV treatment with these powerful booster add-ons.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"24px"},"margin":{"top":"48px"}}}} -->
+<div class="wp-block-columns" style="margin-top:48px">
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card","style":{"border":{"radius":"16px"},"spacing":{"padding":{"top":"28px","bottom":"28px","left":"24px","right":"24px"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card has-white-background-color has-background" style="border-radius:16px;padding-top:28px;padding-bottom:28px;padding-left:24px;padding-right:24px">
+
+<div style="text-align:center"><div class="revived-icon" style="width:64px;height:64px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin:0 auto 12px;background:#E3F2FD"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F4C81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div></div>
+
+<!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"1.05rem","fontWeight":"700"},"spacing":{"margin":{"bottom":"6px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h3 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:1.05rem;font-weight:700;margin-bottom:6px">Vitamin B12 Shot</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","lineHeight":"1.6"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:0.85rem;line-height:1.6">Quick intramuscular injection for an instant energy and metabolism boost.</p>
+<!-- /wp:paragraph -->
+
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card","style":{"border":{"radius":"16px"},"spacing":{"padding":{"top":"28px","bottom":"28px","left":"24px","right":"24px"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card has-white-background-color has-background" style="border-radius:16px;padding-top:28px;padding-bottom:28px;padding-left:24px;padding-right:24px">
+
+<div style="text-align:center"><div class="revived-icon" style="width:64px;height:64px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin:0 auto 12px;background:#E8F5E9"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3AAA35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg></div></div>
+
+<!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"1.05rem","fontWeight":"700"},"spacing":{"margin":{"bottom":"6px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h3 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:1.05rem;font-weight:700;margin-bottom:6px">Glutathione Push</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","lineHeight":"1.6"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:0.85rem;line-height:1.6">Master antioxidant for detox support, skin brightening, and immune defense.</p>
+<!-- /wp:paragraph -->
+
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card","style":{"border":{"radius":"16px"},"spacing":{"padding":{"top":"28px","bottom":"28px","left":"24px","right":"24px"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card has-white-background-color has-background" style="border-radius:16px;padding-top:28px;padding-bottom:28px;padding-left:24px;padding-right:24px">
+
+<div style="text-align:center"><div class="revived-icon" style="width:64px;height:64px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin:0 auto 12px;background:#E0F2F1"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1B7A6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div></div>
+
+<!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"1.05rem","fontWeight":"700"},"spacing":{"margin":{"bottom":"6px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h3 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:1.05rem;font-weight:700;margin-bottom:6px">Biotin Booster</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","lineHeight":"1.6"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:0.85rem;line-height:1.6">Supports healthy hair, skin, and nails. A favorite at beauty and wellness events.</p>
+<!-- /wp:paragraph -->
+
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card","style":{"border":{"radius":"16px"},"spacing":{"padding":{"top":"28px","bottom":"28px","left":"24px","right":"24px"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card has-white-background-color has-background" style="border-radius:16px;padding-top:28px;padding-bottom:28px;padding-left:24px;padding-right:24px">
+
+<div style="text-align:center"><div class="revived-icon" style="width:64px;height:64px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin:0 auto 12px;background:#FFF3E0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E65100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div></div>
+
+<!-- wp:heading {"textAlign":"center","level":3,"style":{"typography":{"fontSize":"1.05rem","fontWeight":"700"},"spacing":{"margin":{"bottom":"6px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h3 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:1.05rem;font-weight:700;margin-bottom:6px">Anti-Nausea Meds</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.85rem","lineHeight":"1.6"}},"textColor":"slate"} -->
+<p class="has-text-align-center has-slate-color has-text-color" style="font-size:0.85rem;line-height:1.6">Zofran (ondansetron) add-on for fast relief from nausea and stomach discomfort.</p>
+<!-- /wp:paragraph -->
+
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+</div>
+<!-- /wp:columns -->
+
+</div>
+<!-- /wp:group -->
+
+
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"clamp(48px, 6vw, 80px)","bottom":"clamp(48px, 6vw, 80px)","left":"clamp(1.5rem, 4vw, 4rem)","right":"clamp(1.5rem, 4vw, 4rem)"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="padding-top:clamp(48px, 6vw, 80px);padding-bottom:clamp(48px, 6vw, 80px);padding-left:clamp(1.5rem, 4vw, 4rem);padding-right:clamp(1.5rem, 4vw, 4rem)">
+
+<!-- wp:columns {"verticalAlignment":"center","style":{"spacing":{"blockGap":{"left":"clamp(2rem, 5vw, 5rem)"}}}} -->
+<div class="wp-block-columns are-vertically-aligned-center">
+
+<!-- wp:column {"verticalAlignment":"center","width":"45%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:45%">
+
+<!-- wp:image {"sizeSlug":"large","style":{"border":{"radius":"16px"}}} -->
+<figure class="wp-block-image size-large" style="border-radius:16px"><img src="/wp-content/uploads/2026/02/pre-event-placeholder.svg" alt="RevIVed pre-event planning and coordination services"/></figure>
+<!-- /wp:image -->
+
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%">
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.85rem","fontWeight":"600","letterSpacing":"2px","textTransform":"uppercase"}},"textColor":"secondary"} -->
+<p class="has-secondary-color has-text-color" style="font-size:0.85rem;font-weight:600;letter-spacing:2px;text-transform:uppercase">Full-Service Planning</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"style":{"typography":{"fontSize":"clamp(1.5rem, 3vw, 2.25rem)","fontWeight":"700"},"spacing":{"margin":{"bottom":"20px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h2 class="wp-block-heading has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:clamp(1.5rem, 3vw, 2.25rem);font-weight:700;margin-bottom:20px">Pre-Event <em>Services</em></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.185), 1rem)","lineHeight":"1.75"},"spacing":{"margin":{"bottom":"28px"}}},"textColor":"slate"} -->
+<p class="has-slate-color has-text-color" style="font-size:clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.185), 1rem);line-height:1.75;margin-bottom:28px">We handle all the planning and logistics so you can focus on running a great event. Our team takes care of everything from consultation to teardown.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"20px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group">
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"16px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
+<div class="wp-block-group">
+<div style="min-width:40px"><div class="revived-icon" style="width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#E3F2FD"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F4C81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div></div>
+<!-- wp:group {"layout":{"type":"flex","orientation":"vertical"},"style":{"spacing":{"blockGap":"2px"}}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.95rem","fontWeight":"600"}},"textColor":"dark-navy"} -->
+<p class="has-dark-navy-color has-text-color" style="font-size:0.95rem;font-weight:600">Wellness Consultation</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.85rem"}},"textColor":"slate"} -->
+<p class="has-slate-color has-text-color" style="font-size:0.85rem">One-on-one planning call with our medical team to design the perfect IV menu.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"16px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
+<div class="wp-block-group">
+<div style="min-width:40px"><div class="revived-icon" style="width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#E8F5E9"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3AAA35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div></div>
+<!-- wp:group {"layout":{"type":"flex","orientation":"vertical"},"style":{"spacing":{"blockGap":"2px"}}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.95rem","fontWeight":"600"}},"textColor":"dark-navy"} -->
+<p class="has-dark-navy-color has-text-color" style="font-size:0.95rem;font-weight:600">Hydration Planning</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.85rem"}},"textColor":"slate"} -->
+<p class="has-slate-color has-text-color" style="font-size:0.85rem">Customized hydration schedule and treatment recommendations based on your event timeline.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"16px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
+<div class="wp-block-group">
+<div style="min-width:40px"><div class="revived-icon" style="width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#E0F2F1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B7A6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div></div>
+<!-- wp:group {"layout":{"type":"flex","orientation":"vertical"},"style":{"spacing":{"blockGap":"2px"}}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.95rem","fontWeight":"600"}},"textColor":"dark-navy"} -->
+<p class="has-dark-navy-color has-text-color" style="font-size:0.95rem;font-weight:600">Branded Setup</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.85rem"}},"textColor":"slate"} -->
+<p class="has-slate-color has-text-color" style="font-size:0.85rem">Co-branded booth, signage, and uniforms that match your event identity and aesthetic.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"blockGap":"16px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
+<div class="wp-block-group">
+<div style="min-width:40px"><div class="revived-icon" style="width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#FFF3E0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E65100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div>
+<!-- wp:group {"layout":{"type":"flex","orientation":"vertical"},"style":{"spacing":{"blockGap":"2px"}}} -->
+<div class="wp-block-group">
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.95rem","fontWeight":"600"}},"textColor":"dark-navy"} -->
+<p class="has-dark-navy-color has-text-color" style="font-size:0.95rem;font-weight:600">On-Site Coordination</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.85rem"}},"textColor":"slate"} -->
+<p class="has-slate-color has-text-color" style="font-size:0.85rem">Dedicated event coordinator handles setup, guest flow, and teardown so you don't have to.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+
+</div>
+<!-- /wp:group -->
+
+</div>
+<!-- /wp:column -->
+
+</div>
+<!-- /wp:columns -->
+
+</div>
+<!-- /wp:group -->
+
+
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"clamp(48px, 6vw, 80px)","bottom":"clamp(48px, 6vw, 80px)","left":"clamp(1.5rem, 4vw, 4rem)","right":"clamp(1.5rem, 4vw, 4rem)"}}},"backgroundColor":"mint-wash","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-mint-wash-background-color has-background" style="padding-top:clamp(48px, 6vw, 80px);padding-bottom:clamp(48px, 6vw, 80px);padding-left:clamp(1.5rem, 4vw, 4rem);padding-right:clamp(1.5rem, 4vw, 4rem)">
+
+<!-- wp:columns {"verticalAlignment":"center","style":{"spacing":{"blockGap":{"left":"clamp(2rem, 5vw, 5rem)"}}}} -->
+<div class="wp-block-columns are-vertically-aligned-center">
+
+<!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%">
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.85rem","fontWeight":"600","letterSpacing":"2px","textTransform":"uppercase"}},"textColor":"accent"} -->
+<p class="has-accent-color has-text-color" style="font-size:0.85rem;font-weight:600;letter-spacing:2px;text-transform:uppercase">Brand Extension</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"style":{"typography":{"fontSize":"clamp(1.5rem, 3vw, 2.25rem)","fontWeight":"700"},"spacing":{"margin":{"bottom":"20px"}}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h2 class="wp-block-heading has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:clamp(1.5rem, 3vw, 2.25rem);font-weight:700;margin-bottom:20px">Promotional <em>Products</em></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.185), 1rem)","lineHeight":"1.75"},"spacing":{"margin":{"bottom":"28px"}}},"textColor":"slate"} -->
+<p class="has-slate-color has-text-color" style="font-size:clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.185), 1rem);line-height:1.75;margin-bottom:28px">Extend the RevIVed experience beyond the IV chair with branded merchandise and promotional products your guests will love.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"20px"}}}} -->
+<div class="wp-block-columns">
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card","style":{"border":{"radius":"12px"},"spacing":{"padding":{"top":"20px","bottom":"20px","left":"20px","right":"20px"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card has-white-background-color has-background" style="border-radius:12px;padding-top:20px;padding-bottom:20px;padding-left:20px;padding-right:20px">
+<div style="text-align:center"><div class="revived-icon" style="width:48px;height:48px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin:0 auto 8px;background:#E3F2FD"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F4C81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div></div>
+<!-- wp:heading {"textAlign":"center","level":4,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"700"}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h4 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:0.9rem;font-weight:700">Swag Kits</h4>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card","style":{"border":{"radius":"12px"},"spacing":{"padding":{"top":"20px","bottom":"20px","left":"20px","right":"20px"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card has-white-background-color has-background" style="border-radius:12px;padding-top:20px;padding-bottom:20px;padding-left:20px;padding-right:20px">
+<div style="text-align:center"><div class="revived-icon" style="width:48px;height:48px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin:0 auto 8px;background:#E8F5E9"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3AAA35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div></div>
+<!-- wp:heading {"textAlign":"center","level":4,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"700"}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h4 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:0.9rem;font-weight:700">Custom Signage</h4>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+</div>
+<!-- /wp:columns -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"20px"},"margin":{"top":"20px"}}}} -->
+<div class="wp-block-columns" style="margin-top:20px">
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card","style":{"border":{"radius":"12px"},"spacing":{"padding":{"top":"20px","bottom":"20px","left":"20px","right":"20px"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card has-white-background-color has-background" style="border-radius:12px;padding-top:20px;padding-bottom:20px;padding-left:20px;padding-right:20px">
+<div style="text-align:center"><div class="revived-icon" style="width:48px;height:48px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin:0 auto 8px;background:#E0F2F1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B7A6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></div></div>
+<!-- wp:heading {"textAlign":"center","level":4,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"700"}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h4 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:0.9rem;font-weight:700">Branded IV Bags</h4>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column">
+<!-- wp:group {"className":"revived-treatment-card","style":{"border":{"radius":"12px"},"spacing":{"padding":{"top":"20px","bottom":"20px","left":"20px","right":"20px"}}},"backgroundColor":"white","layout":{"type":"constrained"}} -->
+<div class="wp-block-group revived-treatment-card has-white-background-color has-background" style="border-radius:12px;padding-top:20px;padding-bottom:20px;padding-left:20px;padding-right:20px">
+<div style="text-align:center"><div class="revived-icon" style="width:48px;height:48px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;margin:0 auto 8px;background:#FFF3E0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E65100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div></div>
+<!-- wp:heading {"textAlign":"center","level":4,"style":{"typography":{"fontSize":"0.9rem","fontWeight":"700"}},"textColor":"dark-navy","fontFamily":"montserrat"} -->
+<h4 class="wp-block-heading has-text-align-center has-dark-navy-color has-text-color has-montserrat-font-family" style="font-size:0.9rem;font-weight:700">Photo Booth Props</h4>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:column -->
+
+</div>
+<!-- /wp:columns -->
+
+</div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center","width":"45%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:45%">
+
+<!-- wp:image {"sizeSlug":"large","style":{"border":{"radius":"16px"}}} -->
+<figure class="wp-block-image size-large" style="border-radius:16px"><img src="/wp-content/uploads/2026/02/promo-products-placeholder.svg" alt="RevIVed branded promotional products and merchandise"/></figure>
+<!-- /wp:image -->
+
+</div>
+<!-- /wp:column -->
+
+</div>
+<!-- /wp:columns -->
+
+</div>
+<!-- /wp:group -->
+
+
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"clamp(48px, 6vw, 80px)","right":"clamp(1.5rem, 4vw, 4rem)","bottom":"clamp(48px, 6vw, 80px)","left":"clamp(1.5rem, 4vw, 4rem)"}},"color":{"background":"#0A1E36"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="background-color:#0A1E36;padding-top:clamp(48px, 6vw, 80px);padding-right:clamp(1.5rem, 4vw, 4rem);padding-bottom:clamp(48px, 6vw, 80px);padding-left:clamp(1.5rem, 4vw, 4rem)">
+
+<!-- wp:heading {"textAlign":"center","style":{"typography":{"fontSize":"clamp(1.5rem, 3vw, 2rem)","fontWeight":"700"}},"textColor":"white","fontFamily":"montserrat"} -->
+<h2 class="wp-block-heading has-text-align-center has-white-color has-text-color has-montserrat-font-family" style="font-size:clamp(1.5rem, 3vw, 2rem);font-weight:700">Ready to Elevate Your Next Event?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.185), 1rem)"}},"textColor":"cloud"} -->
+<p class="has-text-align-center has-cloud-color has-text-color" style="font-size:clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.185), 1rem)">Get a free, no-obligation quote and see how RevIVed can transform your attendee experience.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"32px"}}}} -->
+<div class="wp-block-buttons" style="margin-top:32px">
+<!-- wp:button {"backgroundColor":"secondary","textColor":"white","style":{"border":{"radius":"50px"},"spacing":{"padding":{"top":"14px","bottom":"14px","left":"36px","right":"36px"}},"typography":{"fontSize":"clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.111), 0.95rem)","fontWeight":"600","letterSpacing":"1px","textTransform":"uppercase"}}} -->
+<div class="wp-block-button" style="font-size:clamp(0.875rem, 0.875rem + ((1vw - 0.2rem) * 0.111), 0.95rem);font-weight:600;letter-spacing:1px;text-transform:uppercase"><a class="wp-block-button__link has-secondary-background-color has-white-color has-text-color has-background wp-element-button" href="/free-quote/" style="border-radius:50px;padding-top:14px;padding-right:36px;padding-bottom:14px;padding-left:36px">Get Your Free Quote</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+
+</div>
+<!-- /wp:group -->

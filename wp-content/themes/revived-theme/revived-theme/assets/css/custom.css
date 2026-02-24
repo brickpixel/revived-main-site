@@ -1,0 +1,181 @@
+/* ================================================
+   RevIVed Events - Custom Styles
+   Supplements theme.json for effects that
+   Gutenberg can't handle natively.
+   ================================================ */
+
+/* --- Header --- */
+.revived-header {
+    z-index: 100;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.95) !important;
+    transition: box-shadow 0.3s ease;
+}
+
+.revived-header.scrolled {
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Hero Badge --- */
+.revived-hero-badge {
+    display: inline-flex;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* --- Hero Image --- */
+.revived-hero-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 20px 60px rgba(15, 76, 129, 0.15);
+}
+
+.revived-hero-image-wrapper {
+    position: relative;
+}
+
+/* --- Treatment Cards --- */
+.revived-treatment-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.revived-treatment-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Buttons --- */
+.wp-block-button__link {
+    transition: all 0.3s ease;
+}
+
+.wp-block-button__link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(58, 170, 53, 0.3);
+}
+
+.is-style-outline .wp-block-button__link:hover {
+    box-shadow: 0 4px 15px rgba(15, 76, 129, 0.2);
+}
+
+/* --- Footer Links --- */
+.revived-footer a {
+    color: var(--wp--preset--color--gray);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.revived-footer a:hover {
+    color: var(--wp--preset--color--white);
+}
+
+.revived-footer .is-style-no-bullets {
+    list-style: none;
+}
+
+.revived-footer .is-style-no-bullets li {
+    list-style: none;
+}
+
+/* --- No Bullet Lists (footer, etc.) --- */
+.is-style-no-bullets {
+    list-style: none !important;
+    padding-left: 0 !important;
+}
+
+.is-style-no-bullets li {
+    list-style: none !important;
+}
+
+/* --- Scroll Reveal Animation --- */
+.revived-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.revived-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1024px) {
+    .revived-hero .wp-block-columns {
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Stack hero columns on mobile */
+    .revived-hero .wp-block-column:first-child {
+        order: 2;
+    }
+    .revived-hero .wp-block-column:last-child {
+        order: 1;
+    }
+
+    /* Reduce hero heading size */
+    .revived-hero h1 {
+        font-size: 2.25rem !important;
+    }
+
+    /* Treatment cards: 2 columns on tablet */
+    .wp-block-columns:has(.revived-treatment-card) {
+        flex-wrap: wrap;
+    }
+
+    .wp-block-columns:has(.revived-treatment-card) > .wp-block-column {
+        flex-basis: calc(50% - 0.5rem) !important;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Single column treatment cards on small mobile */
+    .wp-block-columns:has(.revived-treatment-card) > .wp-block-column {
+        flex-basis: 100% !important;
+    }
+
+    .revived-hero h1 {
+        font-size: 1.85rem !important;
+    }
+}
+
+/* --- Utility: Smooth Scroll --- */
+html {
+    scroll-behavior: smooth;
+}
+
+/* --- Services Page V2 Cards --- */
+.revived-service-card-v2 {
+    border: 1px solid rgba(15, 76, 129, 0.06);
+}
+
+.revived-service-card-v2 .revived-service-icon img {
+    width: 100px !important;
+    height: auto;
+    max-height: 160px;
+    object-fit: contain;
+}
+
+/* Services: remove gap between mint-wash section and CTA */
+.has-mint-wash-background-color + .alignfull[style*="#0A1E36"] {
+    margin-top: 0 !important;
+}
+.has-mint-wash-background-color.alignfull {
+    padding-bottom: 24px !important;
+}
+
+/* Services hero responsive */
+@media (max-width: 768px) {
+    .revived-services-hero .wp-block-columns {
+        flex-direction: column-reverse;
+    }
+}
+
+/* --- Cookie notice override to match brand --- */
+.cookie-notice-container {
+    font-family: 'Open Sans', sans-serif !important;
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F5E9"/>
+      <stop offset="100%" style="stop-color:#E0F2F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" rx="16" fill="url(#bg2)"/>
+  <!-- Clipboard -->
+  <rect x="220" y="60" width="160" height="200" rx="8" fill="white" stroke="#0F4C81" stroke-width="2"/>
+  <rect x="260" y="50" width="80" height="20" rx="4" fill="#0F4C81"/>
+  <!-- Checklist items -->
+  <rect x="245" y="100" width="16" height="16" rx="3" fill="#3AAA35" opacity="0.2" stroke="#3AAA35" stroke-width="1.5"/>
+  <path d="M249 108 L253 112 L261 104" fill="none" stroke="#3AAA35" stroke-width="2"/>
+  <rect x="270" y="102" width="90" height="8" rx="4" fill="#0F4C81" opacity="0.15"/>
+  <rect x="245" y="130" width="16" height="16" rx="3" fill="#3AAA35" opacity="0.2" stroke="#3AAA35" stroke-width="1.5"/>
+  <path d="M249 138 L253 142 L261 134" fill="none" stroke="#3AAA35" stroke-width="2"/>
+  <rect x="270" y="132" width="80" height="8" rx="4" fill="#0F4C81" opacity="0.15"/>
+  <rect x="245" y="160" width="16" height="16" rx="3" fill="#1B7A6E" opacity="0.2" stroke="#1B7A6E" stroke-width="1.5"/>
+  <rect x="270" y="162" width="70" height="8" rx="4" fill="#0F4C81" opacity="0.15"/>
+  <rect x="245" y="190" width="16" height="16" rx="3" fill="#1B7A6E" opacity="0.2" stroke="#1B7A6E" stroke-width="1.5"/>
+  <rect x="270" y="192" width="95" height="8" rx="4" fill="#0F4C81" opacity="0.15"/>
+  <!-- Decorative -->
+  <circle cx="100" cy="80" r="50" fill="#3AAA35" opacity="0.06"/>
+  <circle cx="500" cy="300" r="70" fill="#0F4C81" opacity="0.05"/>
+  <text x="300" y="340" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#94A3B8">Event Planning &amp; Coordination</text>
+</svg>

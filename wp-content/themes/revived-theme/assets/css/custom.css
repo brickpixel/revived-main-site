@@ -1,0 +1,2015 @@
+/* ================================================
+   RevIVed Events - Custom Styles
+   Supplements theme.json for effects that
+   Gutenberg can't handle natively.
+   ================================================ */
+
+/* --- Font Enforcement --- */
+body,
+.wp-block-post-content,
+.entry-content {
+    font-family: 'Open Sans', sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+.wp-block-heading,
+.has-montserrat-font-family {
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+/* --- Fix Nav-to-Hero Gap --- */
+.wp-site-blocks > main,
+.wp-site-blocks > .wp-block-group {
+    margin-top: 0 !important;
+}
+
+.wp-block-post-content > .alignfull:first-child,
+.entry-content > .alignfull:first-child,
+.wp-block-post-content > .revived-hero:first-child {
+    margin-top: 0 !important;
+}
+
+/* Remove margin from hero itself */
+.revived-hero {
+    margin-top: 0 !important;
+}
+
+/* Remove empty paragraph gap before hero */
+.wp-block-post-content > p:first-child:empty,
+.entry-content > p:first-child:empty {
+    display: none;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+    font-size: 0;
+}
+
+/* --- Content Side Padding --- */
+.revived-hero,
+.wp-block-group.alignfull {
+    padding-left: clamp(1.5rem, 4vw, 4rem) !important;
+    padding-right: clamp(1.5rem, 4vw, 4rem) !important;
+}
+
+/* --- Header --- */
+.revived-header {
+    z-index: 100;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.97) !important;
+    transition: box-shadow 0.3s ease;
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+    padding-left: max(clamp(1.5rem, 4vw, 4rem), calc((100% - 1200px) / 2 + 24px)) !important;
+    padding-right: max(clamp(1.5rem, 4vw, 4rem), calc((100% - 1200px) / 2 + 24px)) !important;
+}
+
+.revived-header.scrolled {
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Hero Badge (matches HTML original) --- */
+.revived-hero-badge {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    background: rgba(15, 76, 129, 0.06) !important;
+    padding: 8px 18px !important;
+    border-radius: 50px !important;
+    box-shadow: none !important;
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+    color: #0F4C81 !important;
+}
+
+.revived-hero-badge p,
+.revived-hero-badge span {
+    color: #0F4C81 !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    font-family: inherit !important;
+    letter-spacing: inherit !important;
+    text-transform: inherit !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* --- Hero Image --- */
+.revived-hero-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 20px 60px rgba(15, 76, 129, 0.15);
+}
+
+.revived-hero-image-wrapper {
+    position: relative;
+}
+
+/* --- Floating Badge on Hero Image --- */
+.revived-floating-badge {
+    position: absolute !important;
+    bottom: 1.5rem;
+    left: -1rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    z-index: 10;
+    animation: floatBadge 3s ease-in-out infinite;
+}
+
+/* Floating badge checkmark icon - match HTML original:
+   light mint background with green checkmark, not solid green with white */
+.revived-floating-badge > .wp-block-group:first-child {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px;
+    background: #E8F5E9 !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.revived-floating-badge > .wp-block-group:first-child p {
+    color: #3AAA35 !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    line-height: 1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+@keyframes floatBadge {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+/* --- Hero Section Spacing (matches HTML original) --- */
+
+/* Hero overall padding
+   HTML original uses calc(80px + 64px) but its nav is position:fixed (overlaps hero).
+   WP nav stacks normally, so we only need the 64px visual gap. */
+.revived-hero {
+    padding-top: clamp(40px, 5vw, 64px) !important;
+    padding-bottom: clamp(40px, 5vw, 64px) !important;
+}
+
+/* Main hero columns layout */
+.revived-hero > .wp-block-columns {
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem) !important;
+}
+
+/* Hero badge spacing */
+.revived-hero .revived-hero-badge {
+    margin-bottom: 24px !important;
+}
+
+/* Hero h1 spacing */
+.revived-hero h1,
+.revived-hero .wp-block-heading {
+    margin-bottom: 24px !important;
+    line-height: 1.14 !important;
+}
+
+.revived-hero h1 em {
+    font-style: italic !important;
+    color: var(--wp--preset--color--secondary) !important;
+}
+
+/* Hero description paragraph — target only the main description,
+   not the stat labels inside the nested stats columns */
+.revived-hero > .wp-block-columns > .wp-block-column:first-child > p {
+    font-size: 18px !important;
+    line-height: 1.65 !important;
+    margin-bottom: 40px !important;
+    max-width: 520px;
+}
+
+/* Stats labels — uniform 14px, gray, weight 500 */
+.revived-hero .wp-block-column:first-child > .wp-block-columns p {
+    font-size: 14px !important;
+    font-weight: 500;
+    color: #94A3B8 !important;
+    margin-top: -4px;
+}
+
+/* Stats numbers — primary blue color */
+.revived-hero .wp-block-column:first-child > .wp-block-columns .wp-block-heading {
+    color: #0F4C81 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Star in stats inherits gray color from parent paragraph */
+
+/* Hero buttons */
+.revived-hero .wp-block-buttons {
+    margin-bottom: 40px !important;
+    gap: 16px !important;
+}
+
+/* Hero stats row (inner columns at bottom of left column) */
+.revived-hero .wp-block-column:first-child > .wp-block-columns {
+    padding-top: 24px !important;
+    margin-top: 0 !important;
+    border-top: 1px solid rgba(15, 76, 129, 0.1);
+}
+
+/* Ensure all child blocks in hero left column have proper spacing */
+.revived-hero .wp-block-column:first-child > * {
+    margin-top: 0;
+}
+
+/* Remove any WordPress default block gap in hero */
+.revived-hero .wp-block-column:first-child {
+    gap: 0 !important;
+}
+
+/* --- Treatment Cards Grid (matches HTML original) --- */
+/* HTML: grid 5-col, gap 24px, card padding 40px 24px, icon 56px circle */
+.wp-block-columns:has(.revived-treatment-card) {
+    gap: 24px !important;
+    align-items: stretch !important;
+}
+
+.wp-block-columns:has(.revived-treatment-card) > .wp-block-column {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.revived-treatment-card {
+    padding: 40px 24px !important;
+    flex: 1 !important;
+}
+
+.revived-treatment-card h3,
+.revived-treatment-card .wp-block-heading {
+    font-size: 16px !important;
+    margin-bottom: 8px !important;
+}
+
+.revived-treatment-card p {
+    font-size: 14px !important;
+    color: #94A3B8 !important;
+    line-height: 1.5 !important;
+    margin-bottom: 16px !important;
+}
+
+/* --- Treatment Card Icons --- */
+/* Treatment card icons — image-based (replaceable via Media Library)  */
+.revived-treatment-card .revived-treatment-icon {
+    margin: 0 auto 12px !important;
+}
+.revived-treatment-card .revived-treatment-icon img {
+    width: 64px !important;
+    height: auto !important;
+    object-fit: contain !important;
+    border-radius: 8px;
+}
+
+/* Treatment card icons — SVG placeholder style (swap with images anytime) */
+.revived-treatment-card .revived-icon {
+    width: 64px !important;
+    height: 64px !important;
+    border-radius: 50% !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px !important;
+    font-size: 24px;
+}
+
+.revived-icon-dehydration { background: #E3F2FD; color: #0F4C81; }
+.revived-icon-energy      { background: #FFF8E1; color: #F9A825; }
+.revived-icon-recover     { background: #E8F5E9; color: #1B7A6E; }
+.revived-icon-immune      { background: #FFF3E0; color: #E65100; }
+.revived-icon-hangover    { background: #FCE4EC; color: #C62828; }
+
+/* --- Trust Bar --- */
+.revived-trust-bar {
+    border-top: 1px solid rgba(15, 76, 129, 0.06) !important;
+    border-bottom: 1px solid rgba(15, 76, 129, 0.06) !important;
+}
+
+.revived-trust-logo {
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+}
+
+.revived-trust-logo:hover {
+    opacity: 0.8;
+}
+
+/* --- Treatment Cards --- */
+.revived-treatment-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.revived-treatment-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+    border-color: transparent;
+}
+
+/* --- Trust Bar --- */
+.revived-trust-bar p {
+    transition: color 0.2s ease;
+}
+
+/* --- Buttons --- */
+.wp-block-button__link {
+    transition: all 0.3s ease;
+}
+
+.wp-block-button__link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(58, 170, 53, 0.3);
+}
+
+.is-style-outline .wp-block-button__link:hover {
+    box-shadow: 0 4px 15px rgba(15, 76, 129, 0.2);
+}
+
+/* --- CTA Section --- */
+.has-dark-navy-background-color .wp-block-button__link:hover {
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* --- Footer Links --- */
+.revived-footer a {
+    color: var(--wp--preset--color--gray);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.revived-footer a:hover {
+    color: var(--wp--preset--color--white);
+}
+
+/* --- No Bullet Lists --- */
+.is-style-no-bullets,
+.is-style-no-bullets li {
+    list-style: none !important;
+    padding-left: 0 !important;
+}
+
+/* --- Section Headings --- */
+.wp-block-group.alignfull > .wp-block-heading {
+    letter-spacing: -0.02em;
+}
+
+/* --- Scroll Reveal Animation --- */
+.revived-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.revived-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Better separator styling --- */
+.wp-block-separator.is-style-wide {
+    opacity: 0.3;
+}
+
+/* --- Stats row spacing (handled in Hero Section Spacing block above) --- */
+
+/* --- IV Treatments Section --- */
+/* Increase bottom padding to match HTML original (96px) */
+.wp-block-group.alignfull:has(.revived-treatment-card) {
+    padding-bottom: clamp(64px, 8vw, 96px) !important;
+}
+
+/* --- How It Works Section --- */
+/* Section padding to match HTML original (96px top/bottom) */
+.how-it-works {
+    padding-top: clamp(64px, 8vw, 96px) !important;
+    padding-bottom: clamp(64px, 8vw, 96px) !important;
+}
+
+/* Header area: centered, max-width, bottom margin */
+.how-it-works > .wp-block-heading,
+.how-it-works > p {
+    max-width: 520px;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Section label "How It Works" */
+.how-it-works > p:first-child {
+    margin-bottom: 8px !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2.7px !important;
+    color: #334155 !important;
+}
+
+/* Section H2 */
+.how-it-works > .wp-block-heading {
+    margin-bottom: 16px !important;
+}
+
+/* Description paragraph */
+.how-it-works > p.has-slate-color {
+    margin-bottom: clamp(40px, 5vw, 64px) !important;
+}
+
+/* Steps grid: 4 columns, 40px gap, with connecting line */
+.how-it-works > .wp-block-columns {
+    gap: 40px !important;
+    position: relative !important;
+}
+
+/* Connecting gradient line between step circles */
+.how-it-works > .wp-block-columns::before {
+    content: '';
+    position: absolute;
+    top: 28px;
+    left: calc(12.5% + 20px);
+    right: calc(12.5% + 20px);
+    height: 2px;
+    background: linear-gradient(to right, #3AAA35, #1B7A6E);
+    opacity: 0.3;
+    z-index: 0;
+}
+
+/* Step number circular badges — target first <p> inside each step column's group */
+.how-it-works .wp-block-column .wp-block-group > p.has-montserrat-font-family:first-child {
+    width: 56px !important;
+    height: 56px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 auto 16px !important;
+    padding: 0 !important;
+    font-size: 20px !important;
+    font-weight: 800 !important;
+    line-height: 1 !important;
+    color: white !important;
+    position: relative;
+    z-index: 1;
+}
+
+/* Each step column needs relative positioning for z-index to work */
+.how-it-works .wp-block-column {
+    position: relative;
+    z-index: 1;
+}
+
+/* Step 1: Primary Blue bg */
+.how-it-works .wp-block-column:nth-child(1) .wp-block-group > p.has-primary-color:first-child {
+    background: #0F4C81 !important;
+}
+
+/* Step 2: Vitality Green bg */
+.how-it-works .wp-block-column:nth-child(2) .wp-block-group > p.has-secondary-color:first-child {
+    background: #3AAA35 !important;
+}
+
+/* Step 3: Hydration Teal bg */
+.how-it-works .wp-block-column:nth-child(3) .wp-block-group > p.has-accent-color:first-child {
+    background: #1B7A6E !important;
+}
+
+/* Step 4: Dark Navy bg */
+.how-it-works .wp-block-column:nth-child(4) .wp-block-group > p.has-dark-navy-color:first-child {
+    background: #0A1E36 !important;
+}
+
+/* Step headings */
+.how-it-works .wp-block-column .wp-block-heading {
+    font-size: 16px !important;
+    margin-bottom: 8px !important;
+}
+
+/* Step descriptions */
+.how-it-works .wp-block-column .wp-block-group > p.has-slate-color {
+    font-size: 14px !important;
+    color: #94A3B8 !important;
+    line-height: 1.5 !important;
+}
+
+/* --- Why RevIVed Section --- */
+/* Section padding */
+.why-revived {
+    padding-top: clamp(64px, 8vw, 96px) !important;
+    padding-bottom: clamp(64px, 8vw, 96px) !important;
+}
+
+/* 2-column layout: equal widths, 64px gap, vertically centered */
+.why-revived > .wp-block-columns {
+    gap: 64px !important;
+    align-items: center !important;
+    margin-bottom: 96px !important;
+}
+
+/* Image placeholder box: square aspect ratio */
+.why-revived .wp-block-column:first-child > .wp-block-group {
+    aspect-ratio: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 16px !important;
+    overflow: hidden;
+}
+
+/* Section label "Why RevIVed" — match HTML: 18px/700/slate/2.7px spacing/40px mb */
+.why-revived .wp-block-column:last-child > p.has-gray-color {
+    margin-bottom: 40px !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2.7px !important;
+    color: #334155 !important;
+    text-transform: uppercase !important;
+}
+
+/* H2 heading */
+.why-revived .wp-block-column:last-child > .wp-block-heading {
+    margin-bottom: 24px !important;
+}
+
+/* Description paragraph */
+.why-revived .wp-block-column:last-child > p.has-slate-color {
+    font-size: 18px !important;
+    line-height: 1.65 !important;
+    margin-bottom: 40px !important;
+}
+
+/* Benefits list wrapper — vertical stack with 16px gap */
+.why-revived .wp-block-column:last-child > .wp-block-group {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+}
+
+/* Each benefit item row — already flex from Gutenberg, fix gap and LEFT alignment */
+.why-revived .wp-block-column:last-child > .wp-block-group > .wp-block-group.is-layout-flex {
+    gap: 16px !important;
+    align-items: flex-start !important;
+    margin-left: 0 !important;
+    margin-right: auto !important;
+    max-width: none !important;
+    width: 100% !important;
+}
+
+/* Checkmark circle: 28px mint-wash bg, green ✓ */
+.why-revived .benefit-check {
+    width: 28px !important;
+    height: 28px !important;
+    min-width: 28px !important;
+    border-radius: 50% !important;
+    background: #E8F5E9 !important;
+    color: #3AAA35 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-weight: 700 !important;
+    font-size: 14px !important;
+    line-height: 1 !important;
+    margin: 2px 0 0 0 !important;
+    padding: 0 !important;
+}
+
+/* Benefit title — targets the title <p> inside the text group (not the checkmark) */
+.why-revived .is-layout-flex > .wp-block-group.is-layout-constrained p.has-dark-navy-color {
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    margin-bottom: 2px !important;
+    color: #0A1E36 !important;
+}
+
+/* Benefit description */
+.why-revived .is-layout-flex > .wp-block-group.is-layout-constrained p.has-slate-color {
+    font-size: 14px !important;
+    color: #94A3B8 !important;
+    line-height: 1.5 !important;
+}
+
+/* --- Testimonials Section --- */
+/* Section padding: match HTML 96px top/bottom */
+.revived-testimonials {
+    padding-top: 96px !important;
+    padding-bottom: 96px !important;
+}
+
+/* Label "What Clients Say" */
+.revived-testimonials > p.has-secondary-color {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.8px !important;
+    text-transform: uppercase !important;
+    margin-bottom: 8px !important;
+}
+
+/* H2 heading */
+.revived-testimonials > h2,
+.revived-testimonials > .wp-block-heading {
+    font-size: 32px !important;
+    margin-bottom: 64px !important;
+}
+
+/* Cards grid: 3 columns, 24px gap */
+.revived-testimonials > .wp-block-columns {
+    gap: 24px !important;
+    align-items: stretch !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* Each column should stretch */
+.revived-testimonials > .wp-block-columns > .wp-block-column {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Testimonial cards — match HTML: 40px pad, 12px radius */
+.revived-testimonials .wp-block-group.has-white-background-color {
+    padding: 40px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+    border: 1px solid rgba(226, 232, 240, 0.8) !important;
+    flex: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Stars row — force horizontal display, left-aligned */
+.revived-testimonials .wp-block-group.has-white-background-color > p:first-child {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 2px !important;
+    margin-bottom: 16px !important;
+    margin-left: 0 !important;
+    margin-right: auto !important;
+    line-height: 1 !important;
+    width: auto !important;
+    height: auto !important;
+}
+
+/* Star emoji images — consistent 18px size */
+.revived-testimonials .wp-block-group.has-white-background-color > p:first-child img.emoji {
+    width: 18px !important;
+    height: 18px !important;
+    display: inline !important;
+    vertical-align: middle !important;
+}
+
+/* Quote text */
+.revived-testimonials .wp-block-group.has-white-background-color > p.has-slate-color {
+    font-size: 16px !important;
+    line-height: 1.65 !important;
+    color: #334155 !important;
+    font-style: italic !important;
+    margin-bottom: 24px !important;
+    flex: 1 !important;
+}
+
+/* Author row — left-aligned */
+.revived-testimonials .wp-block-group.has-white-background-color > .wp-block-group.is-nowrap {
+    display: flex !important;
+    gap: 12px !important;
+    align-items: center !important;
+    margin-top: auto !important;
+    margin-left: 0 !important;
+    margin-right: auto !important;
+    max-width: none !important;
+    width: 100% !important;
+}
+
+/* Avatar circle — 44px, round */
+.revived-testimonials .wp-block-group.has-white-background-color > .wp-block-group.is-nowrap > .wp-block-group:first-child {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+}
+
+/* Avatar initials text */
+.revived-testimonials .wp-block-group.has-white-background-color > .wp-block-group.is-nowrap > .wp-block-group:first-child p {
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Author info wrapper */
+.revived-testimonials .wp-block-group.has-white-background-color > .wp-block-group.is-nowrap > .wp-block-group:last-child {
+    padding: 0 !important;
+}
+
+/* Author name */
+.revived-testimonials .wp-block-group.has-white-background-color > .wp-block-group.is-nowrap > .wp-block-group:last-child p.has-dark-navy-color {
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Author role */
+.revived-testimonials .wp-block-group.has-white-background-color > .wp-block-group.is-nowrap > .wp-block-group:last-child p.has-gray-color {
+    font-size: 12px !important;
+    color: #94A3B8 !important;
+    margin-top: 0 !important;
+}
+
+/* --- CTA Section ("Ready to Elevate Your Next Event?") --- */
+.wp-block-group.alignfull.has-dark-navy-background-color:not(.revived-footer) {
+    padding-top: 96px !important;
+    padding-bottom: 96px !important;
+    margin-bottom: 0 !important;
+}
+
+/* Remove any gap between CTA and footer */
+.wp-block-post-content > .wp-block-group.alignfull.has-dark-navy-background-color:not(.revived-footer) + * {
+    margin-top: 0 !important;
+}
+
+/* Kill footer margin-top so CTA sits flush against footer */
+footer.wp-block-template-part,
+.wp-block-template-part[data-type="footer"],
+body .wp-site-blocks > footer,
+body .wp-site-blocks > .wp-block-template-part:last-child {
+    margin-top: 0 !important;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+/* Main footer wrapper — padding to match HTML: 64px top, 24px bottom */
+.revived-footer.has-dark-navy-background-color {
+    padding-top: 64px !important;
+    padding-bottom: 24px !important;
+}
+
+/* Constrain footer content to 1200px max-width centered, with 24px inner padding */
+.revived-footer.has-dark-navy-background-color > * {
+    max-width: 1200px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+}
+
+/* Footer columns — 64px gap to match HTML grid */
+.revived-footer .wp-block-columns {
+    gap: 64px !important;
+}
+
+/* Make footer logo white using CSS filter */
+.revived-footer img.custom-logo,
+.revived-footer .wp-block-site-logo img,
+.revived-footer .wp-block-image img {
+    filter: brightness(0) invert(1) !important;
+}
+
+/* Footer column headings — 14px/700/1.4px letter-spacing/uppercase */
+.revived-footer .wp-block-column > p:first-child strong,
+.revived-footer .wp-block-column > .wp-block-heading,
+.revived-footer .wp-block-column > h4,
+.revived-footer .wp-block-column > p.has-white-color:first-child {
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.4px !important;
+    text-transform: uppercase !important;
+}
+
+/* Footer description text */
+.revived-footer .wp-block-column:first-child > p:not(:first-child) {
+    font-size: 14px !important;
+    color: rgba(255, 255, 255, 0.7) !important;
+    line-height: 1.6 !important;
+    margin-bottom: 24px !important;
+}
+
+/* Footer links */
+.revived-footer .wp-block-column a {
+    font-size: 14px !important;
+    color: rgba(255, 255, 255, 0.7) !important;
+    text-decoration: none !important;
+}
+
+.revived-footer .wp-block-column a:hover {
+    color: rgba(255, 255, 255, 1) !important;
+}
+
+/* Footer link list items — spacing */
+.revived-footer .wp-block-column p {
+    margin-bottom: 8px !important;
+}
+
+/* Social icons row */
+.revived-footer .wp-block-social-links,
+.revived-footer .wp-block-group.is-layout-flex:has(a[href*="instagram"], a[href*="facebook"]) {
+    gap: 12px !important;
+    margin-top: 24px !important;
+}
+
+/* Social icon items — 36x36 */
+.revived-footer .wp-block-social-link,
+.revived-footer .wp-block-group.is-layout-flex a {
+    width: 36px !important;
+    height: 36px !important;
+}
+
+/* Footer bottom bar — border-top and padding */
+.revived-footer > .wp-block-group.is-content-justification-space-between,
+.revived-footer > .wp-block-group.is-layout-flex:last-child {
+    border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+    padding-top: 24px !important;
+    margin-top: 48px !important;
+}
+
+/* Footer bottom text */
+.revived-footer .wp-block-group.is-content-justification-space-between p,
+.revived-footer .wp-block-group.is-layout-flex:last-child p {
+    font-size: 13px !important;
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+/* Footer bottom policy links row — 24px gap to match HTML */
+.revived-footer .wp-block-group.is-nowrap.is-layout-flex {
+    gap: 24px !important;
+}
+
+/* ============================================================
+   CONTACT PAGE
+   ============================================================ */
+
+/* Contact hero section — full width via alignfull + page-no-title template */
+.revived-contact-hero {
+    margin-top: 0 !important;
+    padding-top: 64px !important;
+    padding-bottom: 64px !important;
+}
+
+/* Contact hero label */
+.revived-contact-hero > p:first-child {
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.8px !important;
+    text-transform: uppercase !important;
+    color: #3AAA35 !important;
+    margin-bottom: 12px !important;
+}
+
+/* Contact hero heading */
+.revived-contact-hero > .wp-block-heading {
+    font-size: 42px !important;
+    font-weight: 800 !important;
+    color: #0A1E36 !important;
+    margin-bottom: 16px !important;
+}
+
+/* Contact hero description — left-align with heading */
+.revived-contact-hero > p.has-slate-color {
+    font-size: 18px !important;
+    line-height: 1.65 !important;
+    max-width: 1200px !important;
+}
+
+/* Contact page main content area */
+.revived-contact-content {
+    padding: 64px clamp(1.5rem, 4vw, 4rem) 96px !important;
+}
+
+.revived-contact-content > * {
+    max-width: 1200px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Contact columns layout */
+.revived-contact-content > .wp-block-columns {
+    gap: 64px !important;
+    align-items: flex-start !important;
+}
+
+/* Form column heading */
+.revived-contact-content h2 {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    color: #0A1E36 !important;
+    margin-bottom: 8px !important;
+}
+
+/* "Contact Information" heading in right column */
+.revived-contact-content .wp-block-column:last-child > h2 {
+    margin-bottom: 24px !important;
+}
+
+/* Info card styling */
+.contact-info-card {
+    padding: 32px !important;
+    border-radius: 12px !important;
+    margin-bottom: 24px !important;
+}
+
+/* Info card items with emoji icons */
+.contact-info-card .wp-block-group.is-layout-flex {
+    gap: 12px !important;
+    margin-bottom: 20px !important;
+    align-items: flex-start !important;
+}
+
+.contact-info-card .wp-block-group.is-layout-flex:last-child {
+    margin-bottom: 0 !important;
+}
+
+/* Info card label (Email, Phone, Website) */
+.contact-info-card p.has-dark-navy-color {
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    margin-bottom: 2px !important;
+}
+
+/* Info card value */
+.contact-info-card p.has-slate-color {
+    font-size: 14px !important;
+    color: #64748B !important;
+}
+
+/* Serving Nationwide card */
+.contact-nationwide-card {
+    padding: 24px 32px !important;
+    border-radius: 12px !important;
+}
+
+.contact-nationwide-card h3,
+.contact-nationwide-card .wp-block-heading {
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    color: #0A1E36 !important;
+    margin-bottom: 8px !important;
+}
+
+.contact-nationwide-card p {
+    font-size: 14px !important;
+    color: #334155 !important;
+    line-height: 1.6 !important;
+}
+
+/* --- WPForms Styling --- */
+/* Form wrapper */
+.wpforms-container {
+    margin-top: 24px !important;
+}
+
+/* Input fields */
+.wpforms-container input[type="text"],
+.wpforms-container input[type="email"],
+.wpforms-container input[type="tel"],
+.wpforms-container input[type="url"],
+.wpforms-container textarea,
+.wpforms-container select {
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 8px !important;
+    padding: 12px 16px !important;
+    font-size: 15px !important;
+    font-family: 'Open Sans', sans-serif !important;
+    color: #334155 !important;
+    background: #fff !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+    width: 100% !important;
+}
+
+.wpforms-container input[type="text"]:focus,
+.wpforms-container input[type="email"]:focus,
+.wpforms-container textarea:focus {
+    border-color: #3AAA35 !important;
+    box-shadow: 0 0 0 3px rgba(58, 170, 53, 0.1) !important;
+    outline: none !important;
+}
+
+/* Form labels */
+.wpforms-container .wpforms-field-label {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #0A1E36 !important;
+    font-family: 'Open Sans', sans-serif !important;
+    margin-bottom: 6px !important;
+}
+
+/* Sub-labels (First, Last) */
+.wpforms-container .wpforms-field-sublabel {
+    font-size: 13px !important;
+    color: #94A3B8 !important;
+}
+
+/* Required asterisk */
+.wpforms-container .wpforms-required-label {
+    color: #DC2626 !important;
+}
+
+/* Submit button — Vitality Green, matching site buttons */
+.wpforms-container .wpforms-submit-container button,
+.wpforms-container .wpforms-submit-container .wpforms-submit {
+    background: #3AAA35 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 14px 32px !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    font-family: 'Montserrat', sans-serif !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    letter-spacing: 0.02em !important;
+}
+
+.wpforms-container .wpforms-submit-container button:hover,
+.wpforms-container .wpforms-submit-container .wpforms-submit:hover {
+    background: #2E8B2E !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 15px rgba(58, 170, 53, 0.3) !important;
+}
+
+/* Textarea height */
+.wpforms-container textarea {
+    min-height: 150px !important;
+}
+
+/* ============================================================
+   ABOUT US PAGE
+   ============================================================ */
+
+/* About hero section */
+.revived-about-hero {
+    margin-top: 0 !important;
+    padding-top: 64px !important;
+    padding-bottom: 64px !important;
+}
+
+.revived-about-hero > p:first-child {
+    margin-bottom: 12px !important;
+}
+
+.revived-about-hero > .wp-block-heading {
+    margin-bottom: 16px !important;
+}
+
+.revived-about-hero h1 em {
+    font-style: italic !important;
+    color: #3AAA35 !important;
+}
+
+.revived-about-hero > p.has-slate-color {
+    max-width: 1200px !important;
+}
+
+/* About content section */
+.revived-about-content {
+    padding: 64px clamp(1.5rem, 4vw, 4rem) 96px !important;
+}
+
+/* Values section cards — equal height */
+.revived-about-values > .wp-block-columns {
+    align-items: stretch !important;
+}
+
+.revived-about-values > .wp-block-columns > .wp-block-column {
+    display: flex !important;
+}
+
+.revived-about-values > .wp-block-columns > .wp-block-column > .wp-block-group {
+    flex: 1 !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+    border: 1px solid rgba(226, 232, 240, 0.8) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.revived-about-values > .wp-block-columns > .wp-block-column > .wp-block-group:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ============================================================
+   SERVICES PAGE
+   ============================================================ */
+.revived-services-hero {
+    margin-top: 0 !important;
+    padding-top: 32px !important;
+    padding-bottom: 64px !important;
+}
+.revived-services-hero h1 em {
+    font-style: italic !important;
+    color: #3AAA35 !important;
+}
+.revived-services-content {
+    padding: 64px clamp(1.5rem, 4vw, 4rem) 0 !important;
+}
+.revived-services-section h2 {
+    margin-bottom: 12px !important;
+}
+.revived-services-section > p {
+    margin-bottom: 32px !important;
+}
+.revived-services-content hr.wp-block-separator {
+    border-color: rgba(15, 76, 129, 0.08) !important;
+    margin: 0 !important;
+}
+
+/* Service cards — reuse treatment card styling */
+.revived-service-card {
+    padding: 40px 24px !important;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.revived-service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+    border-color: transparent;
+}
+.revived-service-card h3 {
+    font-size: 16px !important;
+    margin-bottom: 8px !important;
+}
+.revived-service-card p {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+}
+.revived-service-card .revived-service-icon {
+    margin: 0 auto 12px !important;
+}
+.revived-service-card .revived-service-icon img {
+    width: 64px !important;
+    height: auto !important;
+    object-fit: contain !important;
+}
+.revived-services-grid {
+    gap: 24px !important;
+    align-items: stretch !important;
+}
+.revived-services-grid > .wp-block-column {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Individual therapy pages (old — kept for compat) */
+.revived-therapy-hero {
+    margin-top: 0 !important;
+    padding-top: 64px !important;
+    padding-bottom: 48px !important;
+}
+.revived-therapy-content {
+    padding: 0 clamp(1.5rem, 4vw, 4rem) 96px !important;
+}
+
+@media (max-width: 768px) {
+    .revived-services-grid {
+        flex-wrap: wrap !important;
+    }
+    .revived-services-grid > .wp-block-column {
+        flex-basis: calc(50% - 12px) !important;
+    }
+}
+@media (max-width: 480px) {
+    .revived-services-grid > .wp-block-column {
+        flex-basis: 100% !important;
+    }
+}
+
+/* --- Services Page V2 Cards --- */
+.revived-service-card-v2 {
+    border: 1px solid rgba(15, 76, 129, 0.06);
+}
+.revived-service-card-v2 .revived-service-icon img {
+    width: 100px !important;
+    height: auto;
+    max-height: 160px;
+    object-fit: contain;
+}
+
+/* Services: remove gap between mint-wash section and CTA */
+.has-mint-wash-background-color + .alignfull[style*="#0A1E36"] {
+    margin-top: 0 !important;
+}
+.wp-block-group.has-mint-wash-background-color.has-global-padding.alignfull {
+    padding-bottom: 48px !important;
+}
+.has-mint-wash-background-color.has-global-padding.is-layout-constrained > :last-child {
+    margin-bottom: 0 !important;
+}
+
+/* Services hero responsive */
+@media (max-width: 768px) {
+    .revived-services-hero .wp-block-columns {
+        flex-direction: column-reverse;
+    }
+}
+
+/* ============================================================
+   IV THERAPY DETAIL PAGES  (/iv-therapy/*)
+   ============================================================ */
+
+/* --- Hero --- */
+.revived-ivt-hero {
+    margin-top: 0 !important;
+}
+.revived-ivt-hero h1 {
+    margin-bottom: 16px !important;
+}
+.revived-ivt-hero-image {
+    margin: 0 auto !important;
+}
+.revived-ivt-hero-image img {
+    max-height: 420px !important;
+    width: auto !important;
+    object-fit: contain !important;
+    margin: 0 auto;
+    display: block;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.10));
+}
+
+/* --- About Section --- */
+.revived-ivt-about h2 {
+    margin-bottom: 20px !important;
+}
+.revived-ivt-image-placeholder {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden;
+}
+.revived-ivt-about-img {
+    margin: 0 auto !important;
+}
+.revived-ivt-about-img img,
+.revived-ivt-condition-img img {
+    max-height: 300px !important;
+    width: auto !important;
+    object-fit: contain !important;
+    margin: 0 auto;
+    display: block;
+    filter: drop-shadow(0 12px 30px rgba(0,0,0,0.08));
+}
+
+/* --- Conditions Section --- */
+.revived-ivt-conditions h2 {
+    margin-bottom: 16px !important;
+}
+
+/* --- Benefits Grid --- */
+.revived-ivt-benefit-card {
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+    border: 1px solid rgba(226, 232, 240, 0.8) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+.revived-ivt-benefit-card:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08) !important;
+    border-color: transparent !important;
+}
+
+/* --- How It Works Steps --- */
+.revived-ivt-steps-grid .wp-block-group.has-white-background-color {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+    border: 1px solid rgba(226, 232, 240, 0.8) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+.revived-ivt-steps-grid .wp-block-group.has-white-background-color:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* --- IV Therapy Index Page --- */
+.revived-ivt-index-hero {
+    margin-top: 0 !important;
+}
+.revived-ivt-index-hero h1 em {
+    font-style: italic !important;
+    color: #3AAA35 !important;
+}
+.revived-ivt-index-card {
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+    border: 1px solid rgba(226, 232, 240, 0.8) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+.revived-ivt-index-card:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08) !important;
+    border-color: transparent !important;
+}
+.revived-ivt-index-icon {
+    margin: 0 auto 12px !important;
+}
+.revived-ivt-index-icon img {
+    width: 80px !important;
+    height: auto !important;
+    object-fit: contain !important;
+    margin: 0 auto;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .revived-ivt-hero .wp-block-columns {
+        flex-direction: column-reverse !important;
+    }
+    .revived-ivt-hero h1 {
+        font-size: 36px !important;
+    }
+    .revived-ivt-hero-image img {
+        max-height: 280px !important;
+    }
+    .revived-ivt-about .wp-block-columns,
+    .revived-ivt-conditions .wp-block-columns {
+        flex-direction: column !important;
+    }
+    .revived-ivt-benefits .wp-block-columns {
+        flex-wrap: wrap !important;
+    }
+    .revived-ivt-benefits .wp-block-columns > .wp-block-column {
+        flex-basis: calc(50% - 12px) !important;
+    }
+    .revived-ivt-steps-grid {
+        flex-direction: column !important;
+    }
+    .revived-ivt-index-grid .wp-block-columns {
+        flex-wrap: wrap !important;
+    }
+    .revived-ivt-index-grid .wp-block-columns > .wp-block-column {
+        flex-basis: calc(50% - 12px) !important;
+    }
+}
+@media (max-width: 480px) {
+    .revived-ivt-hero h1 {
+        font-size: 30px !important;
+    }
+    .revived-ivt-benefits .wp-block-columns > .wp-block-column {
+        flex-basis: 100% !important;
+    }
+    .revived-ivt-index-grid .wp-block-columns > .wp-block-column {
+        flex-basis: 100% !important;
+    }
+}
+
+/* ============================================================
+   FREE QUOTE PAGE
+   ============================================================ */
+
+/* Quote hero section */
+.revived-quote-hero {
+    margin-top: 0 !important;
+    padding-top: 64px !important;
+    padding-bottom: 64px !important;
+}
+
+.revived-quote-hero > p:first-child {
+    margin-bottom: 12px !important;
+}
+
+.revived-quote-hero > .wp-block-heading {
+    margin-bottom: 16px !important;
+}
+
+.revived-quote-hero h1 em {
+    font-style: italic !important;
+    color: #3AAA35 !important;
+}
+
+.revived-quote-hero > p.has-slate-color {
+    max-width: 1200px !important;
+}
+
+/* Quote content section */
+.revived-quote-content {
+    padding: 64px clamp(1.5rem, 4vw, 4rem) 96px !important;
+}
+
+/* Quote info card — spacing between items */
+.quote-info-card > .wp-block-group.is-layout-flex {
+    margin-bottom: 20px !important;
+}
+
+.quote-info-card > .wp-block-group.is-layout-flex:last-child {
+    margin-bottom: 0 !important;
+}
+
+/* Quote info card emoji size */
+.quote-info-card > .wp-block-group.is-layout-flex > p:first-child {
+    min-width: 32px !important;
+    line-height: 1 !important;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1024px) {
+    .revived-hero .wp-block-columns {
+        gap: 2rem;
+    }
+    /* Hide connecting line when steps wrap */
+    .how-it-works > .wp-block-columns::before {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .revived-hero .wp-block-column:first-child {
+        order: 2;
+    }
+    .revived-hero .wp-block-column:last-child {
+        order: 1;
+    }
+
+    .revived-hero h1 {
+        font-size: 2.25rem !important;
+    }
+
+    .wp-block-columns:has(.revived-treatment-card) {
+        flex-wrap: wrap;
+    }
+
+    .wp-block-columns:has(.revived-treatment-card) > .wp-block-column {
+        flex-basis: calc(50% - 0.5rem) !important;
+    }
+
+    .revived-floating-badge {
+        position: relative !important;
+        bottom: auto;
+        left: auto;
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .wp-block-columns:has(.revived-treatment-card) > .wp-block-column {
+        flex-basis: 100% !important;
+    }
+
+    .revived-hero h1 {
+        font-size: 1.85rem !important;
+    }
+}
+
+/* --- Utility --- */
+html {
+    scroll-behavior: smooth;
+}
+
+.wp-block-navigation a {
+    text-decoration: none;
+}
+
+.wp-block-image img {
+    border-radius: inherit;
+}
+
+/* --- Remove WP default block spacing on full-width sections --- */
+.wp-block-group.alignfull + .wp-block-group.alignfull {
+    margin-top: 0;
+}
+
+/* ============================================================
+   HOW IT WORKS PAGE  (/how-it-works/)
+   ============================================================ */
+.revived-hiw-hero { margin-top: 0 !important; }
+.revived-hiw-hero h1 { margin-bottom: 16px !important; }
+.revived-hiw-hero h1 em {
+    font-style: italic !important;
+    color: #3AAA35 !important;
+}
+.revived-hiw-hero-image { display: flex; align-items: center; justify-content: center; }
+.revived-hiw-hero-img img {
+    border-radius: 16px !important;
+    max-height: 400px !important;
+    width: auto !important;
+    object-fit: cover !important;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+}
+
+/* Section images */
+.revived-hiw-section-img img {
+    border-radius: 16px !important;
+    max-height: 380px !important;
+    width: 100% !important;
+    object-fit: cover !important;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.10);
+}
+
+/* Advantage section */
+.revived-hiw-advantage h2 em {
+    font-style: italic !important;
+    color: #3AAA35 !important;
+}
+
+/* Step cards */
+.revived-hiw-step-card {
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04) !important;
+    border: 1px solid rgba(226,232,240,0.8) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+.revived-hiw-step-card:hover {
+    transform: translateY(-3px) !important;
+    box-shadow: 0 12px 36px rgba(0,0,0,0.08) !important;
+    border-color: transparent !important;
+}
+.revived-hiw-step-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.revived-hiw-step-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+/* Use-case cards */
+.revived-hiw-usecase-card {
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04) !important;
+    border: 1px solid rgba(226,232,240,0.8) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+    height: 100%;
+}
+.revived-hiw-usecase-card:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08) !important;
+    border-color: transparent !important;
+}
+.revived-hiw-uc-icon {
+    width: 48px;
+    height: 48px;
+    background: #E8F5E9;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.revived-hiw-uc-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Stats section */
+.revived-hiw-stats {
+    border-radius: 0 !important;
+}
+
+/* CTA section */
+.revived-hiw-cta {
+    text-align: center;
+}
+
+/* ─── Responsive: How It Works ────────────────────────────── */
+@media (max-width: 768px) {
+    .revived-hiw-hero { padding-top: 40px !important; padding-bottom: 40px !important; }
+    .revived-hiw-hero h1 { font-size: 32px !important; }
+    .revived-hiw-hero .wp-block-columns { flex-direction: column !important; }
+    .revived-hiw-hero .wp-block-column { flex-basis: 100% !important; }
+    .revived-hiw-hero-image { margin-top: 32px; }
+
+    .revived-hiw-advantage .wp-block-columns,
+    .revived-hiw-engagement .wp-block-columns {
+        flex-direction: column !important;
+    }
+    .revived-hiw-advantage .wp-block-column,
+    .revived-hiw-engagement .wp-block-column {
+        flex-basis: 100% !important;
+    }
+
+    .revived-hiw-step-card .wp-block-columns {
+        flex-direction: row !important;
+    }
+
+    .revived-hiw-usecases .wp-block-columns {
+        flex-direction: column !important;
+    }
+    .revived-hiw-usecases .wp-block-column {
+        flex-basis: 100% !important;
+        margin-bottom: 16px;
+    }
+
+    .revived-hiw-stats .wp-block-columns {
+        flex-direction: column !important;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .revived-hiw-hero h1 { font-size: 26px !important; }
+    .revived-hiw-advantage h2,
+    .revived-hiw-steps h2,
+    .revived-hiw-engagement h2,
+    .revived-hiw-usecases h2,
+    .revived-hiw-cta h2 { font-size: 28px !important; }
+
+    .revived-hiw-step-card { padding: 20px 20px !important; }
+    .revived-hiw-step-card .wp-block-columns {
+        flex-direction: column !important;
+    }
+    .revived-hiw-step-icon { margin-bottom: 12px; }
+}
+
+/* ============================================================
+   BLOG LISTING PAGE  (/blog/)
+   ============================================================ */
+
+/* Hero */
+.revived-blog-hero {
+    padding: 80px 5% 60px;
+    text-align: center;
+}
+.revived-blog-hero-inner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.revived-blog-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #3AAA35;
+    margin-bottom: 12px;
+}
+.revived-blog-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 0 0 16px;
+    color: #0A1E36;
+}
+.revived-blog-title em {
+    font-style: italic;
+    color: #3AAA35;
+}
+.revived-blog-subtitle {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #475569;
+    margin: 0;
+}
+
+/* Grid Section */
+.revived-blog-grid-section {
+    padding: 0 5% 80px;
+    background: #F8FAFC;
+}
+.revived-blog-grid-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 60px;
+}
+
+/* 3-column grid */
+.revived-blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* Card */
+.revived-blog-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    border: 1px solid rgba(226,232,240,0.8);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.revived-blog-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    border-color: transparent;
+}
+.revived-blog-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* Card Image */
+.revived-blog-card-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background: #EEF2F7;
+}
+.revived-blog-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+.revived-blog-card:hover .revived-blog-card-image img {
+    transform: scale(1.05);
+}
+.revived-blog-card-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EEF2F7;
+}
+.revived-blog-card-placeholder svg {
+    width: 48px;
+    height: 48px;
+    opacity: 0.4;
+}
+
+/* Card Content */
+.revived-blog-card-content {
+    padding: 20px 24px 24px;
+}
+.revived-blog-card-date {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #3AAA35;
+    display: block;
+    margin-bottom: 8px;
+}
+.revived-blog-card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #0A1E36;
+    margin: 0 0 10px;
+}
+.revived-blog-card-excerpt {
+    font-size: 14px;
+    line-height: 1.65;
+    color: #64748B;
+    margin: 0 0 14px;
+}
+.revived-blog-card-readmore {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #3AAA35;
+    transition: color 0.2s ease;
+}
+.revived-blog-card:hover .revived-blog-card-readmore {
+    color: #2D8A2A;
+}
+
+/* Pagination */
+.revived-blog-pagination {
+    margin-top: 48px;
+    text-align: center;
+}
+.revived-blog-pagination .page-numbers {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.revived-blog-pagination .page-numbers li {
+    display: inline-block;
+}
+.revived-blog-pagination .page-numbers li a,
+.revived-blog-pagination .page-numbers li span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 50px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    color: #475569;
+    border: 1px solid rgba(226,232,240,0.8);
+    background: #ffffff;
+}
+.revived-blog-pagination .page-numbers li a:hover {
+    background: #3AAA35;
+    color: #ffffff;
+    border-color: #3AAA35;
+}
+.revived-blog-pagination .page-numbers li span.current {
+    background: #3AAA35;
+    color: #ffffff;
+    border-color: #3AAA35;
+}
+.revived-blog-pagination .page-numbers li a.prev,
+.revived-blog-pagination .page-numbers li a.next {
+    padding: 0 20px;
+}
+
+/* Empty state */
+.revived-blog-empty {
+    text-align: center;
+    padding: 60px 20px;
+}
+.revived-blog-empty h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #0A1E36;
+    margin-bottom: 12px;
+}
+.revived-blog-empty p {
+    font-size: 16px;
+    color: #64748B;
+}
+
+/* CTA */
+.revived-blog-cta {
+    background: #0A2540;
+    padding: 80px 5%;
+    text-align: center;
+}
+.revived-blog-cta-inner {
+    max-width: 700px;
+    margin: 0 auto;
+}
+.revived-blog-cta h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 16px;
+}
+.revived-blog-cta p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.7);
+    margin: 0 0 32px;
+}
+.revived-blog-cta-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.revived-blog-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    padding: 14px 32px;
+    background: #3AAA35;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: background 0.2s ease;
+}
+.revived-blog-btn-primary:hover {
+    background: #2D8A2A;
+    color: #ffffff;
+}
+.revived-blog-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    padding: 14px 32px;
+    background: transparent;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    border-radius: 50px;
+    border: 2px solid #ffffff;
+    transition: all 0.2s ease;
+}
+.revived-blog-btn-outline:hover {
+    background: #ffffff;
+    color: #0A2540;
+}
+
+/* ─── Single Post Styles ──────────────────────────────────── */
+.revived-single-hero {
+    padding: 80px 5% 40px;
+    text-align: center;
+}
+.revived-single-hero-inner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.revived-single-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #0A1E36;
+    margin: 0 0 16px;
+}
+.revived-single-meta {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748B;
+}
+.revived-single-featured {
+    padding: 0 5% 40px;
+}
+.revived-single-featured-inner {
+    max-width: 900px;
+    margin: 0 auto;
+}
+.revived-single-featured-inner img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    object-fit: cover;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.10);
+}
+.revived-single-content {
+    padding: 0 5% 60px;
+}
+.revived-single-content-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #334155;
+}
+.revived-single-content-inner h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #0A1E36;
+    margin: 40px 0 16px;
+}
+.revived-single-content-inner h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #0A1E36;
+    margin: 32px 0 12px;
+}
+.revived-single-content-inner p {
+    margin: 0 0 20px;
+}
+.revived-single-back {
+    text-align: center;
+    padding: 0 5% 60px;
+}
+.revived-blog-btn-outline-dark {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 28px;
+    background: transparent;
+    color: #0F4C81;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 50px;
+    border: 2px solid #0F4C81;
+    transition: all 0.2s ease;
+}
+.revived-blog-btn-outline-dark:hover {
+    background: #0F4C81;
+    color: #ffffff;
+}
+
+/* ─── Responsive: Blog ────────────────────────────────────── */
+@media (max-width: 900px) {
+    .revived-blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 768px) {
+    .revived-blog-hero { padding: 50px 5% 40px; }
+    .revived-blog-title { font-size: 32px; }
+    .revived-single-title { font-size: 30px; }
+    .revived-blog-grid { gap: 20px; }
+}
+@media (max-width: 540px) {
+    .revived-blog-grid {
+        grid-template-columns: 1fr;
+    }
+    .revived-blog-title { font-size: 28px; }
+    .revived-blog-cta h2 { font-size: 26px; }
+    .revived-blog-cta-buttons { flex-direction: column; align-items: center; }
+}
